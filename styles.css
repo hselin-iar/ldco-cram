@@ -518,6 +518,7 @@ table.tt tr.one td { background: color-mix(in srgb, var(--accent) 10%, transpare
 .dg-svg .dg-dot.hl { fill: var(--accent); }
 
 /* Container for the interactive tools (tools.js styles its own contents under .ldt) */
+.cgviz {
   margin-top: 16px; padding: 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
 .cgviz-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 10px; }
 .cgviz-head b { color: var(--strong); } .cgviz-head span { color: var(--muted); font-size: .82rem; }
