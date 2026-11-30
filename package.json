@@ -1,0 +1,8 @@
+{
+  "name": "ldco-cram",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
