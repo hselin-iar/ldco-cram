@@ -517,41 +517,9 @@ table.tt tr.one td { background: color-mix(in srgb, var(--accent) 10%, transpare
 .dg-svg .dg-dash, .dg-svg .dg-l.dg-dash { stroke-dasharray: 6 4; }
 .dg-svg .dg-dot.hl { fill: var(--accent); }
 
-/* Interactive visualisers (from cg-gym), scoped and mapped onto this app's theme */
-.cgviz { --ink: var(--text); --viz-bg: var(--code-bg); --grid: var(--line); --grid-strong: var(--line-2); --axis: var(--line-2); --surface: var(--panel); --surface-2: var(--panel-2); --warn: var(--mid);
+/* Container for the interactive tools (tools.js styles its own contents under .ldt) */
   margin-top: 16px; padding: 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
 .cgviz-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 10px; }
 .cgviz-head b { color: var(--strong); } .cgviz-head span { color: var(--muted); font-size: .82rem; }
-.cgviz .tnum { font-variant-numeric: tabular-nums; }
-.cgviz .small { font-size: .82rem; } .cgviz h4 { margin: 0 0 4px; }
-.cgviz .viz { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
-.cgviz .viz-controls { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; }
-.cgviz .grid-svg { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; max-width: 100%; user-select: none; }
-.cgviz .grid-svg.square { max-width: 520px; margin: 0 auto; }
-.cgviz .stepbar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-.cgviz .stepbar input[type="range"] { flex: 1; min-width: 120px; }
-.cgviz input[type="range"] { accent-color: var(--accent); }
-.cgviz .btn { background: var(--panel-2); color: var(--text); border: 1px solid var(--line); padding: 6px 12px; border-radius: 7px; font: inherit; font-size: .86rem; cursor: pointer; }
-.cgviz .btn:hover:not(:disabled) { border-color: var(--accent); } .cgviz .btn.small { padding: 3px 9px; font-size: .8rem; }
-.cgviz .seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--panel); }
-.cgviz .seg button { background: none; border: 0; padding: 5px 11px; color: var(--muted); font: inherit; font-size: .84rem; border-right: 1px solid var(--line); cursor: pointer; }
-.cgviz .seg button:last-child { border-right: 0; } .cgviz .seg button.on { background: var(--accent); color: var(--accent-ink); font-weight: 600; }
-.cgviz .sliders { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 8px 18px; }
-.cgviz .num { display: grid; grid-template-columns: auto 1fr 3.5em; gap: 10px; align-items: center; font-size: .86rem; }
-.cgviz .num span { color: var(--muted); min-width: 4.5em; } .cgviz .num output { text-align: right; font-family: var(--mono); }
-.cgviz .calc { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px; }
-.cgviz .calc-col { background: var(--panel-2); border-radius: 8px; padding: 12px 14px; display: flex; flex-direction: column; gap: 5px; min-width: 0; }
-.cgviz .calc-col.dda h4::before, .cgviz .calc-col.bres h4::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 8px; border-radius: 2px; }
-.cgviz .calc-col.dda h4::before { background: var(--bad); } .cgviz .calc-col.bres h4::before { background: var(--good); }
-.cgviz .verdict.accept { color: var(--good); } .cgviz .verdict.reject { color: var(--bad); }
-.cgviz .trace { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 3px; font-size: .88rem; }
-.cgviz .matrix { border-collapse: separate; border-spacing: 6px 3px; font-family: var(--mono); } .cgviz .matrix td { background: var(--panel); padding: 3px 12px; border-radius: 4px; text-align: right; }
-.cgviz .code-line { background: var(--code-bg); padding: 8px 10px; border-radius: 6px; font-size: .82rem; overflow-x: auto; white-space: pre; font-family: var(--mono); }
-.cgviz .weights { display: flex; flex-direction: column; gap: 6px; }
-.cgviz .weights div { display: grid; grid-template-columns: 9.5em 1fr 3em; gap: 10px; align-items: center; font-size: .85rem; }
-.cgviz .weights i { display: block; height: 10px; background: var(--accent); border-radius: 2px; min-width: 1px; } .cgviz .weights b { text-align: right; }
-.cgviz .alert { color: var(--bad); font-weight: 500; }
-.cgviz .check { display: inline-flex; gap: 8px; align-items: flex-start; font-size: .9rem; cursor: pointer; }
-.cgviz .muted { color: var(--muted); }
 .dg-svg polyline.dg-poly { fill: none; }
 .dg-svg .tm-grid { stroke: var(--dg-dim-stroke); stroke-width: 1; }

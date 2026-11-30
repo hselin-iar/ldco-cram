@@ -752,7 +752,7 @@
     app.innerHTML = `
       <main class="wrap search">
         <button class="link back" data-act="home">← All units</button>
-        <input id="q" class="q-in" placeholder="Search questions and answers, e.g. 'bresenham' or 'cohen sutherland'" value="${esc(searchQ)}">
+        <input id="q" class="q-in" placeholder="Search questions and answers, e.g. 'k-map' or 'cache mapping'" value="${esc(searchQ)}">
         <ul id="results" class="results"></ul>
       </main>`;
     const q = document.getElementById('q');
